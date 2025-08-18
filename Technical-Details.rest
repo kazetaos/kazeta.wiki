@@ -14,7 +14,7 @@ OS Updates
 
 At the moment, there is no official way to update the operating system. Part of the appeal is that you never have to update. Not updating will ensure that your system and games will continue to work indefinitely.
 
-If you do want to update, there are a few ways.
+If you do want to update, there are a few ways to do so.
 
 Online update
 --------------
