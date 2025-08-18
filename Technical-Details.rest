@@ -71,4 +71,4 @@ The runtime disk image is mounted first, below the game contents on the cartridg
 | Runtime data (read only) |
 +--------------------------+
 
-So, first the runtime is mounted read only, then on top of that, the game data is mounted read only, and finally the writable save overlay is mounted to capture any file changes written by the game.
+So, first the runtime is mounted read only, then on top of that, the game data is mounted read only, and finally the writable save overlay is mounted to capture any file changes made by the game, including game progress.
