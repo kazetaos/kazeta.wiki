@@ -38,14 +38,23 @@ The cartridge itself is never written to. This is to ensure the game data remain
 
 # Runtimes
 
-Kazeta also includes the concept of runtimes. A runtime is a single file which contains everything that is needed for a non-native game to run on Kazeta. For example, the Windows runtime uses umu launcher, the Steam runtime, and GE Proton to run Windows games. Runtimes are disk images with the extension `.kzr` (Kazeta Runtime). The runtime must be included on the cart along with the game and the `.kzi` file must include the directive "Runtime" telling the system which runtime should be used.
+Kazeta also includes the concept of runtimes. A runtime is a single file which contains everything that is needed for a non-native game to run on Kazeta. Runtimes are disk images with the extension `.kzr` (Kazeta Runtime). The runtime must be included on the cart along with the game and the `.kzi` file must include the directive `Runtime` telling the system which runtime should be used.
 
-The runtime disk image is mounted first, below the game contents. So, the final picture looks like so:
+There are currently three available runtimes: Windows, Linux, and "None".
+
+The Linux runtime uses umu launcher and runs games using the Steam runtime for increased compatibility.
+
+The Windows runtime uses umu launcher, the Steam runtime, and GE Proton to run Windows games.
+
+The "None" runtime is the default runtime used when no runtime is specified, it is an empty runtime and runs games against the system libraries.
+
+
+The runtime disk image is mounted first, below the game contents. So, the overall picture of the data layers looks like:
 
 
  Save data (read-write)
-***
+--
  Game data (read only)
-***
+--
  Runtime data (read only)
 
