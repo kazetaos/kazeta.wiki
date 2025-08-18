@@ -43,9 +43,9 @@ Kazeta also includes the concept of runtimes. A runtime is a single file which c
 The runtime disk image is mounted first, below the game contents. So, the final picture looks like so:
 
 ----------------------------
-| Save data (read-write)   |
+ Save data (read-write)
 ----------------------------
-| Game data (read only)    |
+ Game data (read only)
 ----------------------------
-| Runtime data (read only) |
+ Runtime data (read only)
 ----------------------------
