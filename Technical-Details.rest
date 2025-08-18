@@ -63,12 +63,12 @@ The "None" runtime is the default built-in runtime used when no runtime is speci
 
 The runtime disk image is mounted first, below the game contents on the cartridge. So, the overall picture of the data layers looks like:
 
-+--------------------------+
-| Save data (read-write)   |
-+--------------------------+
-| Game data (read only)    |
-+--------------------------+
-| Runtime data (read only) |
-+--------------------------+
++---------------------------------------------------------------------------+
+| Save data (read-write) [/var/kazeta/saves/default/<game id>]              |
++---------------------------------------------------------------------------+
+| Game data (read only) [game data on game cartridge]                       |
++---------------------------------------------------------------------------+
+| Runtime data (read only) [.kzr disk image from game cartridge or system]  |
++---------------------------------------------------------------------------+
 
 So, first the runtime is mounted read only, then on top of that, the game data is mounted read only, and finally the writable save overlay is mounted to capture any file changes made by the game, including game progress.
