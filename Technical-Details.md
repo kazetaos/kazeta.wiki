@@ -8,7 +8,7 @@ Kazeta stores all of its system specific data under `/var/kazeta`.
 Save data, for example, is stored under `/var/kazeta/saves`. Other than game save data, Kazeta stores almost nothing else. This makes the operating system extremely stable over time.
 
 
-## OS Updates
+# OS Updates
 
 At the moment, there is no official way to update the operating system. Part of the appeal is that you never have to update. Not updating will ensure that your system and games will continue to work indefinitely.
 
