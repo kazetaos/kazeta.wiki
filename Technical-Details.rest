@@ -9,6 +9,12 @@ Kazeta stores all of its system specific data under ``/var/kazeta``.
 Save data, for example, is stored under ``/var/kazeta/saves``. Other than game save data, Kazeta stores almost nothing else. This makes the operating system extremely stable over time.
 
 
+Username and password
+==================
+
+When accessing the terminal/tty, the default username and password is ``gamer``. Because ``/etc`` is read-only, this password cannot be changed.
+
+
 OS Updates
 =============
 
