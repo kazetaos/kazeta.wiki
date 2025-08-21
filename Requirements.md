@@ -16,11 +16,9 @@
 ## Officially supported hardware
  - Geekom A5 2025 Edition Mini PC
 
-## Supported controllers
- - Xbox Series controller connected via 8Bitdo Wireless USB Adapter 2 (wired connection is not supported, see note below)
+## Officially supported controllers
  - 8Bitdo Ultimate 2C Wireless Controller wired, or connected via the included dongle
 
 ### Notes
- - Other controllers may work.
- - Bluetooth controllers are not supported at this time, but this is being actively worked on.
- - Due to a limitation of the controller, wired Xbox Series controllers must be connected after the system starts, but some games require the controller to be connected before the game starts, making it difficult to time the connection. For this reason, wired Xbox Series controllers are not officially supported.
+ - Other controllers can work, but may not be a seamless experience.
+ - Bluetooth controllers are not supported.
