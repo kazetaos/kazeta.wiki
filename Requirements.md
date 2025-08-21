@@ -21,4 +21,4 @@
 
 ### Notes
  - Other controllers can work, but may have minor issues.
- - Bluetooth controllers are not supported.
+ - Connecting controllers via Bluetooth is not supported.
