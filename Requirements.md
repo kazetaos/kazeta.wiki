@@ -17,7 +17,7 @@
  - Geekom A5 2025 Edition Mini PC
 
 ## Officially supported controllers
- - 8Bitdo Ultimate 2C Wireless Controller wired, or connected via the included dongle
+ - 8Bitdo Ultimate 2C Wireless Controller connected wirelessly via the included dongle or wired
 
 ### Notes
  - Other controllers can work, but may have minor issues.
