@@ -6,7 +6,7 @@ Unfortunately, SD cards are not very fast. But for most games a speed class of C
 
 # Create cart
 1. Format your media with the ext4 Linux file system.
-2. Copy the game files to the storage media, storing the game files in a standard location such as a folder named "content" is recommended. If the game must be installed, use a tool like Wine, Proton, Heroic Launcher, to install the game, then copy the game files to the storage media. A tool to directly install games to storage media is currently in development.
+2. Copy the game files to the storage media, storing the game files in a standard location such as a folder named "content" is recommended. If the game must be installed, use a tool like Wine, Proton, Heroic Launcher, or others to install the game, then copy the game files to the storage media. A tool to easily install games directly to storage media is currently in development.
 3. Find a 32x32 or 64x64 icon in PNG format. Some sources for icons are https://steamgriddb.com or https://steamdb.info
 4. Copy your desired runtime file to the storage media
 5. Using the reference below create a ``.kzi`` (kazeta info) file on the storage media
