@@ -20,5 +20,5 @@
  - 8Bitdo Ultimate 2C Wireless Controller wired, or connected via the included dongle
 
 ### Notes
- - Other controllers can work, but may not be a seamless experience.
+ - Other controllers can work, but may have minor issues.
  - Bluetooth controllers are not supported.
