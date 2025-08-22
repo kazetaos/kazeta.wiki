@@ -75,7 +75,7 @@ Runtime files look like "windows-1.0.kzr" and "linux-1.0.kzr".
 
 When specifying the runtime, you can include the name only, e.g. "windows" or "linux", include the version, e.g. "windows-1.0", or specify the full filename.
 
-[Download runtime files](https://kazeta.org)
+[Download runtime files](https://github.com/kazetaos/kazeta/wiki/Runtimes)
 
 [Read more technical details about runtimes](https://github.com/kazetaos/kazeta/wiki/Technical-Details#runtimes)
 
