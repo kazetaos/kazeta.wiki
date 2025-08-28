@@ -19,7 +19,7 @@ The file has a single key and value per line with the ``=`` symbol separating th
  - **Id**: A user specified id for the game, this should be unique among all your games and should not contain any spaces or other special characters
  - **Exec**: The executable/command to run the game
  - **Icon**: The path to the icon (must be PNG format)
- - **Runtime**: The name of the runtime to use to launch the game ([Download runtime files](https://kazeta.org))
+ - **Runtime**: The name of the runtime to use to launch the game ([Download runtime files](https://github.com/kazetaos/kazeta/wiki/Runtimes))
 
 ### Linux example
 ```
