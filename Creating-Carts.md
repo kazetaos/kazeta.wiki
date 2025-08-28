@@ -19,7 +19,9 @@ The file has a single key and value per line with the ``=`` symbol separating th
  - **Id**: A user specified id for the game, this should be unique among all your games and should not contain any spaces or other special characters
  - **Exec**: The executable/command to run the game
  - **Icon**: The path to the icon (must be PNG format)
+ - **GamescopeOptions**: Additional options to pass to gamescope
  - **Runtime**: The name of the runtime to use to launch the game ([Download runtime files](https://github.com/kazetaos/kazeta/wiki/Runtimes))
+
 
 ### Linux example
 ```
@@ -27,6 +29,7 @@ Name=Shovel Knight
 Id=shovel-knight
 Exec=./ShovelKnight
 Icon=icon.png
+GamescopeOptions=--filter pixel --scaler integer
 Runtime=linux
 ```
 
@@ -36,6 +39,7 @@ Name=Shovel Knight
 Id=shovel-knight
 Exec=ShovelKnight.exe
 Icon=icon.png
+GamescopeOptions=--filter pixel --scaler integer
 Runtime=windows
 ```
 
@@ -67,6 +71,10 @@ You can also specify environment variables for the game to use, for example:
 This field specifies the path to the icon. The icon must be in PNG format. A size of 64x64 or 32x32 is recommended.
 
 This icon is displayed in the Kazeta bios screen to represent game save data on the screen.
+
+### GamescopeOptions
+
+Anything in this field is applied directly as options to gamescope. You can use this to set a specific resolution, filter or scaling algorithm, and more. See the full list of [available options for details](https://github.com/kazetaos/kazeta/wiki/Gamescope-Options).
 
 ### Runtime
 This field tells Kazeta what runtime to use to run the game. Runtimes provide a compatibility layer for games that do not run on the system natively. There are three runtimes: Windows, Linux, and the built-in default "None" (empty) runtime.
