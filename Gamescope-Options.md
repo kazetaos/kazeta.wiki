@@ -1,5 +1,7 @@
 These options can be used with the `GamescopeOptions` field in the Kazeta Info (.kzi) file.
+
 Taken from `gamescope --help`.
+
 
 ```
   -W, --output-width             output width
