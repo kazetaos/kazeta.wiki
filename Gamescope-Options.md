@@ -94,6 +94,4 @@ Reshade shader options:
 
 Steam Deck options:
   --mura-map                     Set the mura compensation map to use for the display. Takes in a path to the mura map.
-
-
 ```
