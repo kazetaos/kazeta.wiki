@@ -1,5 +1,4 @@
-# KZI Reference
-A file on the cart with the extension ``.kzi`` tells Kazeta how to launch the game. The filename can be anything, but using a consistent name such as ``cart.kzi`` is recommended.
+A file at the top level of the cart with the extension ``.kzi`` tells Kazeta how to launch the game. The filename can be anything, but using a consistent name such as ``cart.kzi`` is recommended.
 
 The file has a single key and value per line with the ``=`` symbol separating them. The available keys are:
  - **Name**: The display name of the game
