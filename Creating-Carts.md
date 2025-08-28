@@ -9,7 +9,7 @@ Unfortunately, SD cards are not very fast. But for most games a speed class of C
 2. Copy the game files to the storage media, storing the game files in a standard location such as a folder named "content" is recommended. If the game must be installed, use Wine, Proton, Heroic Launcher, or others to install the game, then copy the game files to the storage media. A tool to easily install games directly to storage media is currently in development.
 3. Find a 32x32 or 64x64 icon in PNG format. Some sources for icons are https://steamgriddb.com or https://steamdb.info
 4. Copy your desired runtime file to the storage media
-5. Using [this reference document](https://github.com/kazetaos/kazeta/wiki/Kazeta-Info-(KZI)-File-Reference) create a ``.kzi`` (kazeta info) file on the storage media
+5. Using [this reference document](https://github.com/kazetaos/kazeta/wiki/Kazeta-Info-(KZI)-File-Reference) create a Kazeta info (``.kzi``) file at the top level of the storage media
 
 
 # Labels
