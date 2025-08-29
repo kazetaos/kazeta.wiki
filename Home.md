@@ -1,7 +1,7 @@
 ## Getting Started
 
 1. Check the system [requirements](https://github.com/kazetaos/kazeta/wiki/Requirements)
-1. Download the OS installer from [the website](https://kazeta.org)
+1. Download the OS installer from [the website](https://kazeta.org/#download)
 1. Follow the [installation instructions](https://github.com/kazetaos/kazeta/wiki/Installation)
 
 Once installation is complete:
