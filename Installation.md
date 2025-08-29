@@ -1,4 +1,4 @@
-- Download the installer from [the website](https://kazeta.org)
+- Download the installer from [the website](https://kazeta.org/#download)
 - use [etcher](https://www.balena.io/etcher) to flash the installer to a USB stick
 - connect a keyboard
 - boot from the USB stick
