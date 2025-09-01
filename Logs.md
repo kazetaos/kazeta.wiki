@@ -12,7 +12,7 @@ These logs can be found here:
 Game logs are logs that are output by the actual game. Most games output nothing, but some games do output some information that can be helpful when debugging.
 
 On the Kazeta system, you can access game logs at the path:
-`/var/kazeta/saves/default/<game id>/.kazeta/var/run.log` replacing "<game id>" with the specific id of the game whose logs you are after.
+`/var/kazeta/saves/default/<game id>/.kazeta/var/run.log` replacing `<game id>` with the specific id of the game whose logs you are after.
 
 Game logs are stored as part of the game's save file. So you can also transfer your save to external media and inspect the log file on a desktop computer. In that case, the log file is inside the save archive at the path `.kazeta/var/run.log`.
 
