@@ -41,6 +41,8 @@ You can set any id, however, using the game's name as a basis is recommended.
 ### Exec
 This field specifies the executable to use to run the game.
 
+**IMPORTANT NOTE:** Any filenames or paths that contain spaces or other special characters must be encapsulated in double quotes.
+
 #### Windows Exec
 For Windows games it should include the path to the exe, for example ``content/ShovelKnight.exe``. Launch options for the game can be appended after the executable name.
 
