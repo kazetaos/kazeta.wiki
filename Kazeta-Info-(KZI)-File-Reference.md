@@ -29,6 +29,20 @@ GamescopeOptions=--filter pixel --scaler integer
 Runtime=windows
 ```
 
+### Sega Genesis/Mega Drive example
+
+For emulation runtimes such as Sega Genesis/Mega Drive, you simply specify the filename and path of the ROM you wish to launch.
+
+```
+Name=Sonic the Hedgehog
+Id=sonic-1
+Exec="Sonic The Hedgehog (USA, Europe).md"
+Icon=icon.png
+GamescopeOptions=--filter pixel --scaler integer
+Runtime=megadrive
+```
+
+
 ## Field details
 ### Name
 The name is the official name of the game. It may contain spaces and other special characters. Not all special characters can be rendered by the font used by the Kazeta bios.
