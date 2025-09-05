@@ -7,7 +7,7 @@
    * Steam runtime Sniper 3.0.20250723.149183
    * GE Proton 10-12
    * sha256: 9e9baca24ee10c042fb26d344ea9fd78d99321d2ec950624522431f032245cab
-* [Sega Genesis/Mega Drive](https://runtimes.kazeta.org/megadrive-1.0.kzr)
+* [Sega Genesis/Mega Drive 1.0](https://runtimes.kazeta.org/megadrive-1.0.kzr)
    * RetroArch 1.21.0
    * BlastEm 0.6.3-pre
    * sha256: 738be46f4d831bcafd2d2678d66f2e38d77c0a00d9bbf5204c05f0671c0ba7a8
