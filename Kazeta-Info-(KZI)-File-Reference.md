@@ -15,7 +15,6 @@ Name=Shovel Knight
 Id=shovel-knight
 Exec=./ShovelKnight
 Icon=icon.png
-GamescopeOptions=--filter pixel --scaler integer
 Runtime=linux
 ```
 
@@ -25,7 +24,6 @@ Name=Shovel Knight
 Id=shovel-knight
 Exec=ShovelKnight.exe
 Icon=icon.png
-GamescopeOptions=--filter pixel --scaler integer
 Runtime=windows
 ```
 
@@ -38,7 +36,7 @@ Name=Sonic the Hedgehog
 Id=sonic-1
 Exec="Sonic The Hedgehog (USA, Europe).md"
 Icon=icon.png
-GamescopeOptions=--filter pixel --scaler integer
+GamescopeOptions=--filter pixel
 Runtime=megadrive
 ```
 
