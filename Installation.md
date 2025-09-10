@@ -1,5 +1,5 @@
 - Download the installer from [the website](https://kazeta.org/#download)
-- use [etcher](https://www.balena.io/etcher) to flash the installer to a USB stick
+- use [etcher](https://www.balena.io/etcher) to flash the installer to a USB stick - Ventoy and Rufus do NOT work
 - connect a keyboard
 - boot from the USB stick
 - follow the installer directions
