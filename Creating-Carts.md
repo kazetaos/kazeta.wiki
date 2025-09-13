@@ -5,7 +5,7 @@ SD cards are the preferred media because they look and feel like game cartridges
 Unfortunately, SD cards are not very fast. But for most games a speed class of C10/U1 is sufficient. Anything lower and reading as well as writing carts becomes very slow.
 
 # Create cart
-1. Format your media with the ext4 Linux file system. Ensure the name/label of the media does not contain any spaces or other special characters.
+1. Format your media with the ext4 (casefold off) Linux file system. Ensure the name/label of the media does not contain any spaces or other special characters.
 2. Copy the game files to the storage media, storing the game files in a standard location such as a folder named "content" is recommended. If the game must be installed, use Wine, Proton, Heroic Launcher, or others to install the game, then copy the game files to the storage media. A tool to easily install games directly to storage media is currently in development.
 3. Find a 32x32 or 64x64 icon in PNG format. Some sources for icons are https://steamgriddb.com or https://steamdb.info
 4. Copy your desired runtime file to the top level of the storage media
