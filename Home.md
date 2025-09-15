@@ -12,4 +12,4 @@ Once installation is complete:
 
 
 Follow development progress:
-[Kazeta project](https://github.com/orgs/kazetaos/projects/1)
+[Kazeta project page](https://github.com/orgs/kazetaos/projects/1)
