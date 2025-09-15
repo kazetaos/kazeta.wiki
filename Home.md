@@ -9,3 +9,7 @@ Once installation is complete:
 1. Insert a cart into your Kazeta system
 1. Connect a [supported controller](https://github.com/kazetaos/kazeta/wiki/Requirements#officially-supported-controllers) or keyboard
 1. Press the power button to boot Kazeta
+
+
+Follow development progress:
+[Kazeta project](https://github.com/orgs/kazetaos/projects/1)
