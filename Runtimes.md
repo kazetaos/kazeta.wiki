@@ -13,7 +13,7 @@
    * RetroArch 1.21.0
    * BlastEm 0.6.3-pre
    * sha256: b30fda892536574da158955e4dcd1e74611db53bd904ce54ec2186cc89a0d176
-   * Changelog:
+   * Changes:
      * Fixes missing save state functionality
 
 
