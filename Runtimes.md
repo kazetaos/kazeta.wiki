@@ -1,3 +1,5 @@
+## Latest
+
 * [Linux 1.0](https://runtimes.kazeta.org/linux-1.0.kzr)
    * Umu 1.2.6
    * Steam runtime Sniper 3.0.20250723.149183
