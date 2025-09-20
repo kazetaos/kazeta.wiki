@@ -19,6 +19,10 @@
    * RetroArch 1.21.0
    * Snes9x 1.63
    * sha256: cb1ebe4b5659fc835e6a5c823dc002d335fd30f30995a1a99b3cb8be33a6c13b
+* [NES/Famicom 1.0](https://runtimes.kazeta.org/nes-1.0.kzr)
+   * RetroArch 1.21.0
+   * Nestopia 1.53.2
+   * sha256: a335971a63f09683cd1e31e5e1258b80a785b416b875be8c587b28e9293ff670
 
 
 
