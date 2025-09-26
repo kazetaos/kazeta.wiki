@@ -23,6 +23,11 @@
    * RetroArch 1.21.0
    * Nestopia 1.53.2
    * sha256: a335971a63f09683cd1e31e5e1258b80a785b416b875be8c587b28e9293ff670
+* [Nintendo 64 1.0](https://runtimes.kazeta.org/nintendo64-1.0.kzr)
+   * RetroArch 1.21.0
+   * Mupen64Plus-Next 2.8
+   * Internal Resolution: 2240 x 1680
+   * sha256: fc63362da41d8c3dbe9e28e81a8ab5c4d7335f6ed3260ef3ef93d089a2be64e5
 
 
 
