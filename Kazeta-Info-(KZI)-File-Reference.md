@@ -77,7 +77,7 @@ This icon is displayed in the Kazeta bios screen to represent game save data on 
 Anything in this field is applied directly as options to gamescope. You can use this to set a specific resolution, filter or scaling algorithm, and more. See the full list of [available options for details](https://github.com/kazetaos/kazeta/wiki/Gamescope-Options).
 
 ### Runtime
-This field tells Kazeta what runtime to use to run the game. Runtimes provide a compatibility layer for games that do not run on the system natively. There are three runtimes: Windows, Linux, and the built-in default "None" (empty) runtime.
+This field tells Kazeta what runtime to use to run the game. Runtimes provide a compatibility layer for games that do not run on the system natively. There are many different runtimes, including: Windows, Linux, and the built-in default "None" (empty) runtime.
 
 Runtime files look like "windows-1.0.kzr" and "linux-1.0.kzr".
 
