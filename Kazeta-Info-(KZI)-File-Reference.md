@@ -68,7 +68,7 @@ You can also specify environment variables for the game to use, for example:
 ``VAR=1 ./ShovelKnight``
 
 ### Icon
-This field specifies the path to the icon. The icon must be in PNG format. A size of 64x64 or 32x32 is recommended.
+This field specifies the path to the icon. The icon must be in PNG format. Use a size of 32x32 for the best results.
 
 This icon is displayed in the Kazeta bios screen to represent game save data on the screen.
 
