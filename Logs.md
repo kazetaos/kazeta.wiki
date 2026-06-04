@@ -4,7 +4,9 @@ There are two types of logs as part of Kazeta, the session logs, and the game lo
 Session log files contain logs of the session start including the launch of the game cart.
 
 These logs can be found here:
+
 `/var/kazeta/session.log` - the log of the current session
+
 `/var/kazeta/session.log.old` - the log of the previous session, this is usually the log file you want to check if you tried starting a game cart on previous boot and it failed
 
 
