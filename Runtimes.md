@@ -1,14 +1,8 @@
 ## Latest
 
-* [Linux 1.0](https://runtimes.kazeta.org/linux-1.0.kzr)
-   * Umu 1.2.6
-   * Steam runtime Sniper 3.0.20250723.149183
-   * sha256: 9edbd30da69a04770b2780f30e86b74d162279f0cfb1650faf383dd86301a1dc
-* [Windows 1.0](https://runtimes.kazeta.org/windows-1.0.kzr)
-   * Umu 1.2.6
-   * Steam runtime Sniper 3.0.20250723.149183
-   * GE Proton 10-12
-   * sha256: 9e9baca24ee10c042fb26d344ea9fd78d99321d2ec950624522431f032245cab
+* [Windows 2.0](https://runtimes.kazeta.org/windows-2.0.kzr)
+   * GE Proton 11-11
+   * sha256: a4975d69aa2a8160c921331767848e876a2833d367680ed55e277f2a75932707
 * [Sega Genesis/Mega Drive 1.1](https://runtimes.kazeta.org/megadrive-1.1.kzr)
    * RetroArch 1.21.0
    * BlastEm 0.6.3-pre
@@ -37,3 +31,12 @@
    * RetroArch 1.21.0
    * BlastEm 0.6.3-pre
    * sha256: 738be46f4d831bcafd2d2678d66f2e38d77c0a00d9bbf5204c05f0671c0ba7a8
+* [Windows 1.0](https://runtimes.kazeta.org/windows-1.0.kzr)
+   * Umu 1.2.6
+   * Steam runtime Sniper 3.0.20250723.149183
+   * GE Proton 10-12
+   * sha256: 9e9baca24ee10c042fb26d344ea9fd78d99321d2ec950624522431f032245cab
+* [Linux 1.0](https://runtimes.kazeta.org/linux-1.0.kzr)
+   * Umu 1.2.6
+   * Steam runtime Sniper 3.0.20250723.149183
+   * sha256: 9edbd30da69a04770b2780f30e86b74d162279f0cfb1650faf383dd86301a1dc
