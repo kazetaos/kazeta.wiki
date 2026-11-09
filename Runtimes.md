@@ -1,8 +1,8 @@
 ## Latest
 
-* [Windows 2.0](https://runtimes.kazeta.org/windows-2.0.kzr)
-   * GE Proton 11-11
-   * sha256: a4975d69aa2a8160c921331767848e876a2833d367680ed55e277f2a75932707
+* [Windows 3.0](https://runtimes.kazeta.org/windows-3.0.kzr)
+   * GE Proton 11-12
+   * sha256: c7e0f38acaae0a366c27e0fdf518212cd85107d010c3ab6803b96a93b794cee7
 * [Sega Genesis/Mega Drive 1.1](https://runtimes.kazeta.org/megadrive-1.1.kzr)
    * RetroArch 1.21.0
    * BlastEm 0.6.3-pre
@@ -27,6 +27,9 @@
 
 ## Archive
 
+* [Windows 2.0](https://runtimes.kazeta.org/windows-2.0.kzr)
+   * GE Proton 11-11
+   * sha256: a4975d69aa2a8160c921331767848e876a2833d367680ed55e277f2a75932707
 * [Sega Genesis/Mega Drive 1.0](https://runtimes.kazeta.org/megadrive-1.0.kzr)
    * RetroArch 1.21.0
    * BlastEm 0.6.3-pre
